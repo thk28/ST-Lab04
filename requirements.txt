@@ -1,0 +1,10 @@
+# requirements.txt
+fastapi
+uvicorn
+requests
+jsonschema
+pytest
+pytest-html
+pandas
+openpyxl
+matplotlib

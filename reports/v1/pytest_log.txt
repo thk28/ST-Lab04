@@ -1,0 +1,59 @@
+..........F...FFF..........F....F...............F....................... [ 56%]
+.............................FF.......FF......FF.....F.                  [100%]
+================================== FAILURES ===================================
+E   assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+[1m[31mc:\Users\thk\Downloads\stlab04_assignment\test_dishes.py[0m:56: assert 500 == 422
+E   assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+[1m[31mc:\Users\thk\Downloads\stlab04_assignment\test_dishes.py[0m:56: assert 500 == 422
+E   assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+[1m[31mc:\Users\thk\Downloads\stlab04_assignment\test_dishes.py[0m:56: assert 500 == 422
+E   assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+[1m[31mc:\Users\thk\Downloads\stlab04_assignment\test_dishes.py[0m:56: assert 500 == 422
+E   assert True is False
+[1m[31mc:\Users\thk\Downloads\stlab04_assignment\test_dishes.py[0m:117: assert True is False
+E   assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+[1m[31mc:\Users\thk\Downloads\stlab04_assignment\test_dishes.py[0m:129: assert 500 == 422
+E   assert 204 == 403
+     +  where 204 = <Response [204]>.status_code
+[1m[31mc:\Users\thk\Downloads\stlab04_assignment\test_staff.py[0m:87: assert 204 == 403
+E   assert 7 == 10
+[1m[31mc:\Users\thk\Downloads\stlab04_assignment\test_orders.py[0m:100: assert 7 == 10
+E   assert 8 == 10
+[1m[31mc:\Users\thk\Downloads\stlab04_assignment\test_orders.py[0m:113: assert 8 == 10
+E   assert 200 == 403
+     +  where 200 = <Response [200]>.status_code
+[1m[31mc:\Users\thk\Downloads\stlab04_assignment\test_orders.py[0m:199: assert 200 == 403
+E   assert 200 == 403
+     +  where 200 = <Response [200]>.status_code
+[1m[31mc:\Users\thk\Downloads\stlab04_assignment\test_orders.py[0m:211: assert 200 == 403
+E   assert 500 == 409
+     +  where 500 = <Response [500]>.status_code
+[1m[31mc:\Users\thk\Downloads\stlab04_assignment\test_orders.py[0m:282: assert 500 == 409
+E   assert 200 == 409
+     +  where 200 = <Response [200]>.status_code
+[1m[31mc:\Users\thk\Downloads\stlab04_assignment\test_orders.py[0m:282: assert 200 == 409
+E   assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+[1m[31mc:\Users\thk\Downloads\stlab04_assignment\test_orders.py[0m:319: assert 500 < 500
+- Generated html report: file:///c:/Users/thk/Downloads/stlab04_assignment/reports/v1/pytest_report.html -
+=========================== short test summary info ===========================
+FAILED test_dishes.py::TestReq01Pagination::test_negative_invalid_pagination_returns_422[page-params5]
+FAILED test_dishes.py::TestReq01Pagination::test_negative_invalid_pagination_returns_422[limit-params9]
+FAILED test_dishes.py::TestReq01Pagination::test_negative_invalid_pagination_returns_422[limit-params10]
+FAILED test_dishes.py::TestReq01Pagination::test_negative_invalid_pagination_returns_422[limit-params11]
+FAILED test_dishes.py::TestReq03DishDetail::test_edge_out_of_stock_dish_has_available_false
+FAILED test_dishes.py::TestReq03DishDetail::test_negative_non_numeric_id_returns_422[\xb2]
+FAILED test_staff.py::TestReq05StaffOnly::test_negative_student_forbidden_and_state_unchanged
+FAILED test_orders.py::TestReq09Stock::test_negative_out_of_stock_is_atomic
+FAILED test_orders.py::TestReq09Stock::test_negative_missing_dish_in_second_line_is_atomic
+FAILED test_orders.py::TestReq11Cancel::test_negative_other_student_cannot_cancel_returns_403
+FAILED test_orders.py::TestReq11Cancel::test_negative_staff_cannot_cancel_student_order_returns_403
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_empty_or_null_status_on_done_order_returns_409[payload0]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_empty_or_null_status_on_done_order_returns_409[payload1]
+FAILED test_orders.py::TestReq12StatusAndContract::test_edge_json_fast_no_traceback_no_5xx[/dishes?limit=abc-False]
+14 failed, 113 passed in 0.91s

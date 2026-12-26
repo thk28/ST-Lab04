@@ -1,0 +1,183 @@
+INFO:     Started server process [12612]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58450 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders/1/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "DELETE /dishes/11 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "DELETE /dishes/12 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders/2/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "DELETE /dishes/13 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "DELETE /dishes/14 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "DELETE /dishes/15 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "DELETE /dishes/16 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "DELETE /dishes/17 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "GET /dishes/18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "GET /dishes/19 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/3/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "DELETE /dishes/18 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "DELETE /dishes/19 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "GET /dishes/20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/4/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "DELETE /dishes/20 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "GET /dishes/21 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "DELETE /dishes/21 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "DELETE /dishes/22 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58454 - "GET /dishes/23 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "DELETE /dishes/23 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "GET /orders/5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "GET /orders/5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/5/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "DELETE /dishes/24 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "GET /orders/6 HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:58454 - "POST /orders/6/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "DELETE /dishes/25 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "GET /orders/7 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:58454 - "POST /orders/7/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "DELETE /dishes/26 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "GET /orders/9999 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "GET /dishes/27 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/8/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "GET /dishes/27 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/8/cancel HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "DELETE /dishes/27 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders/9/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/9/cancel HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "GET /dishes/28 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/9/cancel HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "DELETE /dishes/28 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "PATCH /orders/10/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/10/cancel HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "GET /orders/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "GET /dishes/29 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/10/cancel HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "DELETE /dishes/29 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders/11/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/11/cancel HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "DELETE /dishes/30 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders/12/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/12/cancel HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "DELETE /dishes/31 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders/13/cancel HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:58454 - "POST /orders/13/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "DELETE /dishes/32 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "PATCH /orders/14/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "PATCH /orders/14/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/14/cancel HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "DELETE /dishes/33 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "PATCH /orders/15/status HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "GET /orders/15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/15/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "DELETE /dishes/34 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "PATCH /orders/16/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "PATCH /orders/16/status HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "GET /orders/16 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/16/cancel HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "DELETE /dishes/35 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "PATCH /orders/17/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "PATCH /orders/17/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "PATCH /orders/17/status HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "GET /orders/17 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/17/cancel HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "DELETE /dishes/36 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders/18/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "PATCH /orders/18/status HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "GET /orders/18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/18/cancel HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "DELETE /dishes/37 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "PATCH /orders/19/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "PATCH /orders/19/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "PATCH /orders/19/status HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:58454 - "POST /orders/19/cancel HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "DELETE /dishes/38 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "PATCH /orders/20/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "PATCH /orders/20/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "PATCH /orders/20/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/20/cancel HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58454 - "DELETE /dishes/39 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "PATCH /orders/21/status HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:58454 - "GET /orders/21 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /orders/21/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "DELETE /dishes/40 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /dishes HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "POST /orders HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58454 - "PATCH /orders/22/status HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:58454 - "POST /orders/22/cancel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "DELETE /dishes/41 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "GET /dishes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "GET /dishes/9999 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58454 - "GET /dishes/abc HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:58454 - "GET /dishes?limit=abc HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:58454 - "GET /orders/9999 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58528 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58528 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58528 - "GET / HTTP/1.1" 404 Not Found
